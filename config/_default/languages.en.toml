@@ -12,6 +12,7 @@ title = "dogdong | iOS & AI"
 
 [params.author]
   name = "dogdong"
+  image = "https://avatars.githubusercontent.com/u/16606842?v=4"
   headline = "iOS 开发 · AI 应用探索"
   bio = "持续记录 iOS 开发实践，并探索 AI 在移动应用中的使用方式。"
   links = [
